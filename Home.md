@@ -1,1 +1,1 @@
-# Documentation for CodeCTRL can be found [here](https://codectrl.authentura.com)
+# Documentation for CodeCTRL can be found [here](https://codectrl.authentura.com/docs)
